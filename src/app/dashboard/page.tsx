@@ -151,7 +151,7 @@ export default function DashboardPage() {
           <div className="bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-2xl p-8">
             <PenTool className="h-16 w-16 text-blue-400 mx-auto mb-6" />
             <h1 className="text-2xl font-bold text-white mb-4">
-              Welcome to NoteCollab
+              Welcome to NoterCollab
             </h1>
             <p className="text-slate-300 mb-6">
               Please sign in to view your notes.
